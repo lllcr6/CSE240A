@@ -1,0 +1,380 @@
+[
+  {
+    "method": "gshare",
+    "params": [
+      8
+    ],
+    "mean_rate": 14.231130822851714,
+    "allocated_state_bytes": 264,
+    "logical_state_bits": 520,
+    "peak_rss_bytes": 1261568,
+    "seconds": 1.8825712090000004
+  },
+  {
+    "method": "gshare",
+    "params": [
+      10
+    ],
+    "mean_rate": 9.421015324364348,
+    "allocated_state_bytes": 1032,
+    "logical_state_bits": 2058,
+    "peak_rss_bytes": 1261568,
+    "seconds": 1.8460625839999993
+  },
+  {
+    "method": "gshare",
+    "params": [
+      12
+    ],
+    "mean_rate": 6.644855228054971,
+    "allocated_state_bytes": 4104,
+    "logical_state_bits": 8204,
+    "peak_rss_bytes": 1277952,
+    "seconds": 1.825494083999998
+  },
+  {
+    "method": "gshare",
+    "params": [
+      13
+    ],
+    "mean_rate": 5.599342339050451,
+    "allocated_state_bytes": 8200,
+    "logical_state_bits": 16397,
+    "peak_rss_bytes": 1277952,
+    "seconds": 1.7893865820000006
+  },
+  {
+    "method": "gshare",
+    "params": [
+      14
+    ],
+    "mean_rate": 4.8680618361786285,
+    "allocated_state_bytes": 16392,
+    "logical_state_bits": 32782,
+    "peak_rss_bytes": 1277952,
+    "seconds": 1.836308291
+  },
+  {
+    "method": "gshare",
+    "params": [
+      16
+    ],
+    "mean_rate": 4.230416959465689,
+    "allocated_state_bytes": 65544,
+    "logical_state_bits": 131088,
+    "peak_rss_bytes": 1343488,
+    "seconds": 1.8086511250000008
+  },
+  {
+    "method": "tournament",
+    "params": [
+      6,
+      10,
+      10
+    ],
+    "mean_rate": 5.525103097624894,
+    "allocated_state_bytes": 5264,
+    "logical_state_bits": 12550,
+    "peak_rss_bytes": 1277952,
+    "seconds": 1.8934767080000015
+  },
+  {
+    "method": "tournament",
+    "params": [
+      9,
+      6,
+      10
+    ],
+    "mean_rate": 5.657750486342745,
+    "allocated_state_bytes": 5200,
+    "logical_state_bits": 8329,
+    "peak_rss_bytes": 1277952,
+    "seconds": 1.9362142500000026
+  },
+  {
+    "method": "tournament",
+    "params": [
+      9,
+      8,
+      10
+    ],
+    "mean_rate": 5.200445259976908,
+    "allocated_state_bytes": 5392,
+    "logical_state_bits": 10761,
+    "peak_rss_bytes": 1277952,
+    "seconds": 1.886074457999996
+  },
+  {
+    "method": "tournament",
+    "params": [
+      9,
+      10,
+      6
+    ],
+    "mean_rate": 7.392675521553233,
+    "allocated_state_bytes": 2320,
+    "logical_state_bits": 4745,
+    "peak_rss_bytes": 1261568,
+    "seconds": 1.9381810429999966
+  },
+  {
+    "method": "tournament",
+    "params": [
+      9,
+      10,
+      8
+    ],
+    "mean_rate": 5.957160019687375,
+    "allocated_state_bytes": 3088,
+    "logical_state_bits": 6665,
+    "peak_rss_bytes": 1261568,
+    "seconds": 1.8864117080000007
+  },
+  {
+    "method": "tournament",
+    "params": [
+      9,
+      10,
+      10
+    ],
+    "mean_rate": 4.724768476055644,
+    "allocated_state_bytes": 6160,
+    "logical_state_bits": 14345,
+    "peak_rss_bytes": 1277952,
+    "seconds": 1.8882941240000015
+  },
+  {
+    "method": "tournament",
+    "params": [
+      9,
+      10,
+      12
+    ],
+    "mean_rate": 4.106859858580613,
+    "allocated_state_bytes": 18448,
+    "logical_state_bits": 45065,
+    "peak_rss_bytes": 1277952,
+    "seconds": 1.9133670420000009
+  },
+  {
+    "method": "tournament",
+    "params": [
+      9,
+      10,
+      14
+    ],
+    "mean_rate": 3.992253928448853,
+    "allocated_state_bytes": 67600,
+    "logical_state_bits": 167945,
+    "peak_rss_bytes": 1343488,
+    "seconds": 1.958109124
+  },
+  {
+    "method": "tournament",
+    "params": [
+      9,
+      12,
+      10
+    ],
+    "mean_rate": 4.188382598135674,
+    "allocated_state_bytes": 9232,
+    "logical_state_bits": 22537,
+    "peak_rss_bytes": 1294336,
+    "seconds": 2.0186740010000044
+  },
+  {
+    "method": "tournament",
+    "params": [
+      9,
+      14,
+      10
+    ],
+    "mean_rate": 4.04873221235943,
+    "allocated_state_bytes": 21520,
+    "logical_state_bits": 49161,
+    "peak_rss_bytes": 1294336,
+    "seconds": 1.931850917000002
+  },
+  {
+    "method": "tournament",
+    "params": [
+      12,
+      10,
+      10
+    ],
+    "mean_rate": 4.0543485895709175,
+    "allocated_state_bytes": 13328,
+    "logical_state_bits": 28684,
+    "peak_rss_bytes": 1310720,
+    "seconds": 1.8997390839999966
+  },
+  {
+    "method": "tournament",
+    "params": [
+      14,
+      10,
+      10
+    ],
+    "mean_rate": 3.4809992531799145,
+    "allocated_state_bytes": 37904,
+    "logical_state_bits": 77838,
+    "peak_rss_bytes": 1310720,
+    "seconds": 1.9169788740000016
+  },
+  {
+    "method": "custom",
+    "params": [
+      64,
+      30,
+      72
+    ],
+    "mean_rate": 4.301823932884279,
+    "allocated_state_bytes": 1992,
+    "logical_state_bits": 15934,
+    "peak_rss_bytes": 1261568,
+    "seconds": 2.0901199580000025
+  },
+  {
+    "method": "custom",
+    "params": [
+      128,
+      30,
+      72
+    ],
+    "mean_rate": 3.760882331985675,
+    "allocated_state_bytes": 3976,
+    "logical_state_bits": 31806,
+    "peak_rss_bytes": 1261568,
+    "seconds": 2.068289624000002
+  },
+  {
+    "method": "custom",
+    "params": [
+      256,
+      8,
+      72
+    ],
+    "mean_rate": 5.301094697077892,
+    "allocated_state_bytes": 2312,
+    "logical_state_bits": 18472,
+    "peak_rss_bytes": 1277952,
+    "seconds": 1.9322989590000006
+  },
+  {
+    "method": "custom",
+    "params": [
+      256,
+      16,
+      72
+    ],
+    "mean_rate": 3.9511228164301775,
+    "allocated_state_bytes": 4360,
+    "logical_state_bits": 34864,
+    "peak_rss_bytes": 1277952,
+    "seconds": 1.9786456659999985
+  },
+  {
+    "method": "custom",
+    "params": [
+      256,
+      24,
+      72
+    ],
+    "mean_rate": 3.407270605690149,
+    "allocated_state_bytes": 6408,
+    "logical_state_bits": 51256,
+    "peak_rss_bytes": 1261568,
+    "seconds": 2.0307105839999977
+  },
+  {
+    "method": "custom",
+    "params": [
+      256,
+      30,
+      24
+    ],
+    "mean_rate": 3.3445912749168296,
+    "allocated_state_bytes": 7944,
+    "logical_state_bits": 63550,
+    "peak_rss_bytes": 1261568,
+    "seconds": 1.991790917000003
+  },
+  {
+    "method": "custom",
+    "params": [
+      256,
+      30,
+      48
+    ],
+    "mean_rate": 3.239382310323905,
+    "allocated_state_bytes": 7944,
+    "logical_state_bits": 63550,
+    "peak_rss_bytes": 1277952,
+    "seconds": 2.046763876000014
+  },
+  {
+    "method": "custom",
+    "params": [
+      256,
+      30,
+      72
+    ],
+    "mean_rate": 3.2532541944477855,
+    "allocated_state_bytes": 7944,
+    "logical_state_bits": 63550,
+    "peak_rss_bytes": 1261568,
+    "seconds": 1.920663250000004
+  },
+  {
+    "method": "custom",
+    "params": [
+      256,
+      30,
+      96
+    ],
+    "mean_rate": 3.3082146025797172,
+    "allocated_state_bytes": 7944,
+    "logical_state_bits": 63550,
+    "peak_rss_bytes": 1261568,
+    "seconds": 2.0127650410000015
+  },
+  {
+    "method": "custom",
+    "params": [
+      256,
+      30,
+      128
+    ],
+    "mean_rate": 3.3677332076160416,
+    "allocated_state_bytes": 7944,
+    "logical_state_bits": 63550,
+    "peak_rss_bytes": 1261568,
+    "seconds": 2.0078707110000025
+  },
+  {
+    "method": "custom",
+    "params": [
+      512,
+      30,
+      72
+    ],
+    "mean_rate": 2.9600850040871496,
+    "allocated_state_bytes": 15880,
+    "logical_state_bits": 127038,
+    "peak_rss_bytes": 1261568,
+    "seconds": 1.9915087090000014
+  },
+  {
+    "method": "custom",
+    "params": [
+      1024,
+      30,
+      72
+    ],
+    "mean_rate": 2.8106148536819875,
+    "allocated_state_bytes": 31752,
+    "logical_state_bits": 254014,
+    "peak_rss_bytes": 1277952,
+    "seconds": 2.018715458999999
+  }
+]
